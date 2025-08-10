@@ -1,0 +1,232 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.navbar{
+    height: 60px;
+    width: 100%;
+}
+.navbarmain{
+    height: 60px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo{
+    height: 50px;
+    width: 100px;
+}
+.search{
+    height: 50px;
+    width: 600px;
+}
+.icons{
+    height: 50px;
+    width: 200px;
+}
+.logo img{
+    height: 100%;
+    width: 100px;
+}
+.search input{
+    height: 50px;
+    width: 70%;
+}
+.search button{
+    height: 50px;
+    width: 28%;
+}
+.icons i{
+    font-size: 30px;
+}
+.menu{
+    height: 50px;
+    width: 100%;
+}
+.menumain{
+    height: 50px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+}
+.menumain ul{
+    display: flex;
+    list-style: none;
+}
+.menumain ul li{
+    text-decoration: none;
+}
+.banner{
+    height: 500px;
+    width: 100%;
+}
+.bannermain{
+    height: 500px;
+    width: 90%;
+    margin: auto
+}
+.bannermain img{
+    height: 500px;
+    width: 100%;
+}
+.text{
+    height: 60px;
+    width: 100%;
+}
+.textmain{
+    height: 60px;
+    width: 90%;
+    align-content: center;
+    margin: auto;
+}
+.content{
+    height: 220px;
+    width: 100%;
+}
+.contentmain{
+    height: 220px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu6{
+    height: 200px;
+    width: 16%;
+    background-color: white;
+    align-content: center;
+    justify-items: center;
+}
+.menu6 img{
+    height: 150px;
+    width:70%;
+    display: block;
+}
+.banner2{
+    height: 220px;
+    width: 100%;
+}
+.banner2main{
+    height: 220px;
+    width:90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.ban2{
+    height: 200px;
+    width: 48%;
+}
+.ban2 img{
+    height: 100%;
+    width: 100%;
+
+}
+.text2{
+    height: 60px;
+    width: 100%;
+}
+.text2main{
+    height: 60px;
+    width: 90%;
+    margin: auto;
+    align-content: center;
+}
+.gallery{
+    height: 800px;
+    width: 100%;
+}
+.gallerymain{
+    height: 800px;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+.gallerycontent{
+    height: 365px;
+    width: 19%;
+    background-color: white;
+    border: 1px solid grey;
+    border-radius: 2%;
+}
+.img1{
+    height: 170px;
+    width: 220px;
+}
+.img2{
+ height: 42px;
+ width: 70px;
+}
+.gallerycontent p{
+    display: inline-block;
+    margin:4% 0% 0% 2% ;
+    border-radius: 10%;
+}
+.gallerycontent span{
+    margin:2% 0% 2% 2% ; 
+    display: block;
+}
+.gallerycontent button{
+    border: none;
+    border-radius: 10%;
+    background-color: green;
+}
+.services{
+    height: 320px;
+    width: 100%;
+}
+.servicesmain{
+    height: 320px;
+    width: 90%;
+    margin: auto;
+    justify-content: space-evenly;
+    align-items: center;
+    display: flex;
+}
+.services4{
+    height: 220px;
+    width: 23%;
+    align-content: center;
+}
+.footer{
+    height: 500px;
+    width: 100%;
+}
+.footermain{
+    height: 500px;
+    width: 90%;
+    background-color: darkgray;
+    margin: auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.foot{
+    height: 300px;
+    width: 15%;
+}
+.foot ul{
+    text-decoration: none;
+}
+.foot li{
+    list-style: none;
+}
+.menumain ul li{
+    margin-left: 30px;
+}
+.menumain button{
+    height: 30px ;
+    width: 150px;
+    border: none;
+    background-color: green;
+}
